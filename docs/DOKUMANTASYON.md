@@ -448,7 +448,7 @@ yazılır; $d_i$ iki sıralama arasındaki farktır. **Neden Pearson değil?** P
 |:----------------------------|:---------------------------------------------------------------------------------------------------|:------------|
 | Doğrusal (en küçük kareler) | 40 ayda eksi ölüm tahmini (en düşük −3,2); kalıntılar değişen varyanslı [\[41\]](#ref-breusch1979) | Elendi      |
 | Poisson                     | Varyansın ortalamaya eşit olmasını ister; bizde 2,66 kat. AIC 1.633 [\[42\]](#ref-akaike1974)      | Elendi      |
-| Negatif binom               | Fazla oynaklığa izin verir. AIC 1.450                                                              | **Seçildi** |
+| Negatif binom               | Aşırı yayılımı modeller. AIC 1.450                                                              | **Seçildi** |
 
 **Tablo 18.** Regresyon türlerinin karşılaştırması
 
@@ -951,7 +951,7 @@ Bu verinin her satırı ölmüş bir insandır. Dört ilke izlendi. Birincisi, a
 | K-015        | Robust ölçekleme                         | Uç aydan en az etkilenen yöntem                                        |
 | K-021, K-045 | Yaş doldurulmadı                         | Eksiklik rastgele değil; hata 8 yıl                                    |
 | K-027        | Gerçek uç değer silinmedi                | Etkisi ölçüldü, sonuç değişmedi                                        |
-| K-032        | Negatif binom                            | Poisson’a göre 2,66 kat oynaklık                                       |
+| K-032        | Negatif binom                            | Poisson varsayımına göre 2,66 kat yayılım                                       |
 | K-038        | “Yılda %2 artış” elendi                  | Sıkı testte p = 0,055                                                  |
 | K-048        | 17 ek kurulum                            | Sonucun tek bir seçime bağlı olmadığını görmek                         |
 | K-050        | Üç bölge, üç ay önerisi                  | Seçimde kullanılmayan yıllarda da %38                                  |
@@ -976,7 +976,7 @@ Günlüğün tamamı 48 kayıttır ve `docs/KARAR_GUNLUGU.md` dosyasındadır. *
 | Esneklik         | elasticity                 | Biri %1 değişince ötekinin yüzde kaç değiştiği                                 |
 | Güven aralığı    | confidence interval        | Tahminin yanılma payını gösteren aralık                                        |
 | p değeri         | p-value                    | H0 doğruyken bu kadar uç sonucun olasılığı                                     |
-| Negatif binom    | negative binomial          | Çok oynak sayımlar için regresyon türü                                         |
+| Negatif binom    | negative binomial          | Aşırı yayılımlı sayım verisi için regresyon türü                                         |
 | Eğitim / test    | train / test               | Modelin öğrendiği ve sınandığı veri                                            |
 | Dengeli doğruluk | balanced accuracy          | Sınıf başarılarının ortalaması                                                 |
 | Silhouette       | silhouette                 | Kümelerin ne kadar ayrı olduğunu gösteren ölçü                                 |

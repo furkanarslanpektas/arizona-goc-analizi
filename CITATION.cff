@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bu çalışmayı kullanırsanız lütfen aşağıdaki gibi kaynak gösterin; ölüm verisi için ayrıca Humane Borders ve Pima County Office of the Medical Examiner kaynak gösterilmelidir."
+title: "Daha Az Geçiş, Daha Az Ölüm mü? Arizona Çölündeki Göçmen Ölümleri ile Sınır Geçişlerinin İlişkisi, 2000–2024"
+type: software
+authors:
+  - family-names: "Pektaş"
+    given-names: "Furkan Arslan"
+  - family-names: "Kaptan"
+    given-names: "Kaan Efe"
+date-released: 2026-12-23
