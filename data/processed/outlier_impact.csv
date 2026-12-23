@@ -1,0 +1,5 @@
+,"ρ(yakalama, taze ölüm)","ρ(yakalama, tüm ölüm)",oran artışı – tümü (x),oran artışı – taze (x),max_değişim_%,yön_aynı
+Tüm veri,0.709,0.144,8.425,2.567,0.0,True
+Gerçek toplu ölümler hariç,0.682,0.103,8.935,2.765,28.8,True
+Tüm olay kümeleri hariç,0.682,0.092,8.789,2.728,35.975,True
+Global IQR-outlier aylar hariç,0.716,-0.294,9.821,2.934,303.773,False

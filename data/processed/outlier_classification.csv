@@ -1,0 +1,8 @@
+sınıf,örnek,kayıt/ay,karar
+Hatalı / imkânsız değer,"Yaş 99 (iskelet, 'bilinmiyor' kodu)",1,NaN yapıldı (K-009)
+Hatalı / imkânsız değer,"Arizona dışı koordinat, aralık dışı tarih",0,Yok — kontrol edildi
+"Gerçek, mevsimsel uç",Temmuz 2005: 69 ölüm (3 global yöntem de işaretledi),1,"Korundu: Temmuz bağlamında robust z = 3,2 < 3,5"
+"Gerçek, bağlamsal (mevsim dışı)","Kış ayları: Oca 2007, Oca 2010, Mar 2006 — soğuk maruziyeti",4,Korundu + bayrak: hava olayı
+"Gerçek, tek olay","Toplu ölüm (taze, aynı gün ≤10 km): çoğu trafik/şiddet",108,Korundu + duyarlılık analizi
+Ölçüm/arama artefaktı,Bulunma kümesi: aynı gün bulunan eski kalıntılar,110,Korundu; ölüm zamanı değil ARAMA zamanını gösterir
+"Gerçek, temsil edici olmayan",Yaş 60–70 (IQR üst sınırı 59),22,"Korundu: gerçek kişiler, sayıca az"

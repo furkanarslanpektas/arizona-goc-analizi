@@ -1,0 +1,12 @@
+hipotez,test,istatistik,p,karar
+H1,Spearman yıllık: yakalama ~ taze ölüm,ρ=0.71,7.36e-05,H0 REDDEDİLDİ
+H1,Spearman yıllık: yakalama ~ tüm ölüm,ρ=0.14,0.491,H0 reddedilemedi
+H1,Spearman aylık: yakalama ~ taze ölüm,ρ=0.37,4.90e-11,H0 REDDEDİLDİ
+H1,Spearman aylık: yakalama ~ tüm ölüm,ρ=-0.03,0.590,H0 reddedilemedi
+H2,Kruskal-Wallis: yerleşime mesafe × 3 dönem,H=76.2,2.90e-17,H0 REDDEDİLDİ
+H2,Mann-Whitney: yerleşime mesafe P1 vs P2,medyan 19.3 → 24.8 km,6.49e-18,H0 REDDEDİLDİ
+H2,Kruskal-Wallis: sınıra mesafe × 3 dönem,H=153.1,5.82e-34,H0 REDDEDİLDİ
+H2,Mann-Whitney: sınıra mesafe P1 vs P2,medyan 41.8 → 34.2 km,1.25e-13,H0 REDDEDİLDİ
+H2,"Mann-Whitney: yerleşime mesafe, iskelet vs taze/yeni",medyan 24.2 vs 20.4 km,4.08e-10,H0 REDDEDİLDİ
+H3,"Ki-kare: iskelet kalıntısı × dönem (paylar % [22.2, 43.5, 39.7])","χ²=178.8, sd=2, Cramér V=0.21",1.50e-39,H0 REDDEDİLDİ
+H3,"Ki-kare: federal koruma alanı × dönem (paylar % [10.5, 28.3, 21.0])","χ²=173.7, sd=2, Cramér V=0.20",1.93e-38,H0 REDDEDİLDİ

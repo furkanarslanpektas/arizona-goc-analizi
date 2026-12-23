@@ -1,0 +1,47 @@
+{
+ "cause_group": {
+  "Belirlenemedi": 2162,
+  "Maruziyet – sıcak": 1353,
+  "Travma / şiddet / kaza": 391,
+  "Maruziyet – belirtilmemiş": 91,
+  "Maruziyet – soğuk": 69,
+  "Hastalık / tıbbi": 56,
+  "Boğulma": 45
+ },
+ "land_type": {
+  "Kabile arazisi": 1717,
+  "Federal koruma alanı": 802,
+  "Özel arazi": 626,
+  "Eyalet / yerel": 519,
+  "Federal çok amaçlı": 356,
+  "Askeri alan": 102,
+  "Bilinmiyor / taşınmış": 45
+ },
+ "corridor_g": {
+  "San Miguel": 1550,
+  "Sasabe": 598,
+  "Nogales": 447,
+  "Cabeza Prieta": 436,
+  "Ajo": 334,
+  "Cowlick": 311,
+  "Patagonia": 152,
+  "North of Corridor Divisions": 142,
+  "Sierra Vista": 50,
+  "Bernadino": 48,
+  "Goldwater": 44,
+  "Douglas": 42,
+  "Diğer": 13
+ },
+ "age_group": {
+  "Bilinmiyor": 1504,
+  "18–29 (genç)": 1121,
+  "30–44 (orta)": 1118,
+  "45+ (ileri)": 304,
+  "0–17 (çocuk)": 120
+ },
+ "sex": {
+  "male": 3459,
+  "female": 608,
+  "undetermined": 100
+ }
+}

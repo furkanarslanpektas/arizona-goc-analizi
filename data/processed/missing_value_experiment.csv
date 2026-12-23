@@ -1,0 +1,6 @@
+yontem,MAE,ss,ort,yayilim_kaybi_%
+Sil (yalnız bilinenler),,10.114,31.444,0.374
+Ortalama,8.312,8.092,31.444,20.291
+Medyan,8.267,8.116,30.996,20.059
+Koridor medyanı,8.277,8.16,31.028,19.626
+KNN (15 komşu),8.484,8.279,31.525,18.451

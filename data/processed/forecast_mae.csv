@@ -1,0 +1,4 @@
+model,MAE
+pred_nb,2.9833430450854106
+pred_naive,3.101666666666667
+pred_naive_last5,3.716666666666667
